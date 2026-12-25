@@ -1,0 +1,20 @@
+# גופני "סוג כתב" של harita.co.il
+
+מ-25.12.2026 כל הקבצים כאן הם גופנים חופשיים. **שמות הקבצים נשארו הישנים**, כי תבנית דף המוצר בטואול ועורך העיצוב מצביעים עליהם.
+
+| קובץ | באתר | מה באמת בפנים | רישיון |
+|---|---|---|---|
+| DAVID.TTF | דפוס דוד | David Libre Regular | OFL 1.1 |
+| DAVIDBD.TTF | (לא בשימוש) | David Libre Bold | OFL 1.1 |
+| STAM.TTF | גוטמן סתם | Stam Ashkenaz CLM, עם מיפוי גרש/גרשיים/מקפים לתווים קיימים | GPL 2 + font exception |
+| KTAVYADCLM-BOLDITALIC.OTF | כתב יד | Ktav Yad CLM | GPL 2 |
+| ANKACLM-BOLD.OTF | כתב יד אנקה | Anka CLM | GPL 2 |
+| GYADBR.TTF | גוטמן ברש | Gveret Levin | OFL 1.1 |
+| Times New Roman Bold.ttf | English 1 | Tinos Bold | OFL 1.1 |
+| Lucida Calligraphy Font.ttf | English 2 | Quintessential | OFL 1.1 |
+| Goldie Boxing.ttf | English 3 | Chewy | Apache 2.0 |
+| Madina.ttf | English 4 (כתב מחובר) | Parisienne | OFL 1.1 |
+| segoepr.ttf | English 5 Segoe | Kalam | OFL 1.1 |
+
+קרדיטים מלאים: https://danharita.github.io/harita-editor/credits.html
+מקור גופני CLM: https://culmus.sourceforge.io
