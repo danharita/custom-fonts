@@ -18,3 +18,6 @@
 
 קרדיטים מלאים: https://danharita.github.io/harita-editor/credits.html
 מקור גופני CLM: https://culmus.sourceforge.io
+
+## גופן שלנו
+`HaritaSaloon-Regular.ttf` ("Harita Saloon"): Ribeye של Astigmatic עם קו צל לחריטה, רישיון OFL 1.1 (לכן בשם אחר). נוצר עם `tools/shade.py` (מרווח 0.033, עומק 0.08).
