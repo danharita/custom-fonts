@@ -21,3 +21,7 @@
 
 ## גופן שלנו
 `HaritaSaloon-Regular.ttf` ("Harita Saloon"): Ribeye של Astigmatic עם קו צל לחריטה, רישיון OFL 1.1 (לכן בשם אחר). נוצר עם `tools/shade.py` (מרווח 0.033, עומק 0.08).
+
+`HaritaBella-Regular.ttf` ("Harita Bella"): כתב מחובר באנגלית, אותיות גדולות מ-Ephesis וקטנות מ-Carattere, בעובי אחיד לחריטה. OFL 1.1.
+`HaritaShira-Regular.ttf` ("Harita Shira"): כתב יד עברי שצויר מאפס, עם האנגלית והספרות של Bella. OFL 1.1 (בגלל החלק האנגלי).
+שניהם נבנים עם `tools/build.py` (האותיות העבריות מצוירות ב-`tools/heb.py`).
